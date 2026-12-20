@@ -97,7 +97,7 @@ make
 При успешной сборке создаётся файл `chardev.ko` -
 загружаемый модуль ядра.
 
-![Сборка модуля]()
+<img width="797" height="297" alt="Сборка" src="https://github.com/user-attachments/assets/cdc47865-c763-48e1-b7fd-8558c51bd8a9" />
 
 ## Загрузка модуля
 
@@ -118,7 +118,7 @@ chardev: Модуль загружен), major = <номер устройств�
 
 Старший номер устройства назначается ядром динамически.
 
-![Загрузка модуля]()
+<img width="687" height="147" alt="Загрузка модуля" src="https://github.com/user-attachments/assets/60869517-a774-42f5-8245-b85c45a6cb5a" />
 
 ## Проверка создания файла символьного устройства
 
@@ -134,7 +134,7 @@ grep chardev /proc/devices
 устройствами. Для выполнения проверок используются права
 администратора.
 
-![Создание файла символьного устройства]()
+<img width="862" height="122" alt="Создание файла устройства" src="https://github.com/user-attachments/assets/00307902-993e-4107-8cf1-1710e673f08c" />
 
 ## Запись и чтение данных
 
@@ -171,7 +171,7 @@ sudo cat /dev/ALLMIGHTY_MEGA_ELTEX_chardev
 Hello world
 ```
 
-![Запись и чтение данных]()
+<img width="1056" height="167" alt="Запись и чтние" src="https://github.com/user-attachments/assets/b456b313-7ecc-4121-bd36-b794938e6691" />
 
 ## Проверка повторной записи и чтения
 
@@ -209,7 +209,7 @@ Bye
 
 Функция `simple_read_from_buffer()` обеспечивает корректное чтение данных с учётом текущей позиции файла.
 
-![Проверка повторного чтения и записи]()
+<img width="685" height="137" alt="Запись и чтение 2" src="https://github.com/user-attachments/assets/867821d7-2e47-4186-9fd1-02ef91cbc210" />
 
 ## Проверка ограничения размера буфера
 
@@ -239,7 +239,7 @@ sudo cat /dev/ALLMIGHTY_MEGA_ELTEX_chardev
 Bye
 ```
 
-![Проверка ограничения размера буфера]()
+<img width="1187" height="136" alt="Переполнение буфера" src="https://github.com/user-attachments/assets/c7314351-4fb0-44ea-95d8-f8d7ddc2a0a5" />
 
 ## Выгрузка модуля
 
@@ -261,4 +261,4 @@ sudo dmesg | tail -1
 chardev: Модуль выгружен(
 ```
 
-![Выгрузка модуля]()
+<img width="835" height="152" alt="Выгрузка" src="https://github.com/user-attachments/assets/408e6416-b03a-4684-8b0e-20dba53ed879" />
