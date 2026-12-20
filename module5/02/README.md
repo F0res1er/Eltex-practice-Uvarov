@@ -76,7 +76,7 @@ make
 
 При успешной сборке создаётся файл `proc.ko` - загружаемый модуль ядра.
 
-![Сборка модуля]()
+<img width="787" height="302" alt="Сборка" src="https://github.com/user-attachments/assets/87b23d13-c77a-401d-bcdf-8a3fc6fd3a29" />
 
 ## Загрузка модуля
 
@@ -95,7 +95,7 @@ sudo dmesg | tail -1
 proc: Модуль загружен)
 ```
 
-![Загрузка модуля]()
+<img width="687" height="147" alt="Загрузка модуля" src="https://github.com/user-attachments/assets/71102c4d-569e-4487-b72e-dcdae3b59f37" />
 
 ## Проверка создания виртуального файла
 
@@ -106,7 +106,7 @@ ls -l /proc/proc
 Файл создаётся с правами доступа `0644`, позволяющими всем
 пользователям читать данные, а владельцу файла — записывать их.
 
-![Создание файла в procfs]()
+<img width="632" height="72" alt="proc" src="https://github.com/user-attachments/assets/06860f57-feaf-4336-bd00-828ac37986d1" />
 
 ## Запись и чтение данных
 
@@ -135,7 +135,7 @@ cat /proc/proc
 Hello world
 ```
 
-![Запись и чтение данных]()
+<img width="776" height="106" alt="Запись и чтение 1" src="https://github.com/user-attachments/assets/b583dcd0-4215-492a-b4b9-a7d2bc47f1f2" />
 
 ## Проверка повторной записи и чтения
 
@@ -157,7 +157,7 @@ Bye
 Каждая новая запись заменяет содержимое буфера.
 Повторное открытие файла позволяет снова прочитать сообщение.
 
-![Проверка повторного чтения и записи]()
+<img width="685" height="137" alt="Запись и чтение 2" src="https://github.com/user-attachments/assets/a750fb36-0853-4bd5-885e-8ba36617263a" />
 
 ## Проверка ограничения размера буфера
 
@@ -189,7 +189,7 @@ cat /proc/proc
 Bye
 ```
 
-![Проверка ограничения размера буфера]()
+<img width="1171" height="151" alt="Превышение размера" src="https://github.com/user-attachments/assets/adfd2b89-c1b0-431b-a630-e5785904a861" />
 
 ## Выгрузка модуля
 
@@ -211,4 +211,4 @@ sudo dmesg | tail -1
 proc: Модуль выгружен(
 ```
 
-![Выгрузка модуля]()
+<img width="677" height="142" alt="Выгрузка модуля" src="https://github.com/user-attachments/assets/9d38031f-7240-41d8-a011-c966b21f4bf1" />
