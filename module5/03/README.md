@@ -111,7 +111,7 @@ make
 
 При успешной сборке создаётся файл `kbleds.ko` - загружаемый модуль ядра.
 
-![Сборка модуля]()
+<img width="745" height="287" alt="Сборка" src="https://github.com/user-attachments/assets/e91dc449-dcd9-44e7-985f-3752b02be4ea" />
 
 ## Загрузка модуля
 
@@ -146,7 +146,7 @@ sudo dmesg | tail -1
 kbleds: Модуль загружен)
 ```
 
-![Загрузка модуля]()
+<img width="642" height="126" alt="Загрузка" src="https://github.com/user-attachments/assets/058cb2b0-432e-425d-a805-4e5d39398444" />
 
 ## Проверка создания виртуального файла
 
@@ -163,7 +163,7 @@ cat /sys/kernel/kbleds/mask
 0
 ```
 
-![Создание файла в sysfs]()
+<img width="697" height="102" alt="Проверка файла" src="https://github.com/user-attachments/assets/572a15d1-258d-4daa-bacd-3cbc6b014cad" />
 
 ## Проверка управления отдельными светодиодами
 
@@ -203,7 +203,7 @@ cat /sys/kernel/kbleds/mask
 4
 ```
 
-![Маска 010]()
+<img width="726" height="150" alt="Моргание по одному" src="https://github.com/user-attachments/assets/2695379d-4e07-4aef-9b8f-068987e2b955" />
 
 ## Проверка одновременного управления светодиодами
 
@@ -221,7 +221,7 @@ cat /sys/kernel/kbleds/mask
 6
 ```
 
-![Маска 101]()
+<img width="717" height="90" alt="Моргание всех" src="https://github.com/user-attachments/assets/27fda8ff-ca49-4baa-af95-220a7a107a99" />
 
 ## Проверка обработки некорректных значений
 
@@ -263,7 +263,7 @@ cat /sys/kernel/kbleds/mask
 0
 ```
 
-![Обработка некорректных значений]()
+<img width="747" height="171" alt="Неправильные аргументы" src="https://github.com/user-attachments/assets/ef5b6317-54e5-4260-9d83-54f2b8c4bda5" />
 
 ## Отключение мигания
 
@@ -282,7 +282,7 @@ cat /sys/kernel/kbleds/mask
 
 Все светодиоды должны быть выключены.
 
-![Отключение мигания]()
+<img width="742" height="95" alt="Отключение мигания" src="https://github.com/user-attachments/assets/95d903a2-fa0b-471d-a280-dbb4a07590aa" />
 
 ## Выгрузка модуля
 
@@ -305,4 +305,4 @@ sudo dmesg tail -1
 kbleds: Модуль выгружен(
 ```
 
-![Выгрузка модуля]()
+<img width="635" height="121" alt="Выгрузка" src="https://github.com/user-attachments/assets/d37d5543-6f52-47c0-9c66-78686bac068a" />
