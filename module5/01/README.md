@@ -42,7 +42,7 @@ make
 
 При успешной сборке создаётся файл `hello.ko` — загружаемый модуль ядра.
 
-![Сборка модуля и создание файла hello.ko]()
+<img width="777" height="300" alt="Сборка модуля" src="https://github.com/user-attachments/assets/08b1d8bc-fc4b-4887-a779-1ea9727d39af" />
 
 
 ## Загрузка модуля
@@ -61,7 +61,7 @@ sudo dmesg | tail -1
 Hello world! Я родился
 ```
 
-![Загрузка модуля и вывод приветствия в журнале ядра]()
+<img width="685" height="172" alt="Загрузка модуля" src="https://github.com/user-attachments/assets/fe8e6877-90f6-4ad4-9b07-3ac06f740209" />
 
 ## Выгрузка модуля
 
@@ -79,4 +79,4 @@ sudo dmesg | tail -1
 Cleaning! Вычищаем помоечку
 ```
 
-![Выгрузка модуля и вывод сообщения о завершении работы]()
+<img width="677" height="97" alt="Выгрузка модуля" src="https://github.com/user-attachments/assets/e4f44708-2299-4922-88ea-6296770d8a6c" />
