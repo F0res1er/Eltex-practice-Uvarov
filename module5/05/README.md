@@ -127,7 +127,7 @@ make
 - `netlink_kernel.ko` - загружаемый модуль ядра.
 - `netlink_user` - исполняемая пользовательская программа.
 
-![Сборка]()
+<img width="785" height="312" alt="Сборка" src="https://github.com/user-attachments/assets/e87eee6c-5e3a-49d1-912a-f809620429b7" />
 
 ## Загрузка модуля
 
@@ -146,7 +146,7 @@ sudo dmesg | tail -1
 netlink_kernel: Модуль загружен), protocol = 31
 ```
 
-![Загрузка модуля]()
+<img width="797" height="256" alt="Загрузка модуля" src="https://github.com/user-attachments/assets/c43beeae-d6d6-49e8-ba03-cd3e7329af0e" />
 
 ## Проверка создания сокета Netlink
 
@@ -156,7 +156,7 @@ awk 'NR == 1 || ($2 == 31 && $3 == 0)' /proc/net/netlink
 
 В файле `/proc/net/netlink` содержится информация о зарегистрированных сокетах Netlink в текущем сетевом пространстве имён. Для созданного сокета значение поля `Eth` должно быть равно 31, а значение поля `Pid` - 0. Нулевой идентификатор соответствует сокету пространства ядра.
 
-![Создание сокета Netlink]()
+<img width="797" height="106" alt="Проверка сокета" src="https://github.com/user-attachments/assets/4584ce3d-9df0-401c-983a-0becf682a84c" />
 
 ## Обмен данными
 
@@ -187,7 +187,7 @@ sudo dmesg | tail -1S
 netlink_kernel: Получено сообщение от пользователя: Hello
 ```
 
-![Обмен данными]()
+<img width="1392" height="152" alt="Обмен1" src="https://github.com/user-attachments/assets/eeb28570-c881-4906-8162-54603fb32c2e" />
 
 ## Проверка повторного обмена данными
 
@@ -210,7 +210,7 @@ Received message from kernel: Hello from kernel
 
 Каждый запуск программы создаёт отдельный сокет. После получения ответа выделенная память освобождается, а сокет закрывается.
 
-![Повторный обмен данными]()
+<img width="1396" height="212" alt="Обмен2" src="https://github.com/user-attachments/assets/2662599b-2342-4690-b797-3088f08622b1" />
 
 ## Выгрузка модуля
 
@@ -231,7 +231,7 @@ sudo dmesg | tail -1
 netlink_kernel: Модуль выгружен(
 ```
 
-![Выгрузка модуля]()
+<img width="982" height="126" alt="Выгрузка модуля" src="https://github.com/user-attachments/assets/519b43ef-9b63-4eff-8906-e2cc7fc3f7ae" />
 
 ## Проверка обработки ошибки
 
@@ -249,4 +249,4 @@ socket: Protocol not supported
 
 Проверка результата выполнения `socket()` предотвращает дальнейшее использование некорректного файлового дескриптора.
 
-![Обработка ошибки]()
+<img width="612" height="67" alt="Проверка обработки ошибки" src="https://github.com/user-attachments/assets/6a0de985-baa3-4999-9798-f1a18a9518cc" />
