@@ -114,7 +114,7 @@ make
 
 При успешной сборке создаётся файл `nf.ko`
 
-![Сборка модуля]()
+<img width="791" height="306" alt="Сборка" src="https://github.com/user-attachments/assets/89ff6729-0389-438c-a1cf-368dc19e32ed" />
 
 ## Загрузка модуля
 
@@ -132,7 +132,7 @@ sudo dmesg | tail -1
 nf: Модуль загружен)
 ```
 
-![Загрузка модуля]()
+<img width="681" height="172" alt="Загрузка модуля" src="https://github.com/user-attachments/assets/64d6d5e9-c2eb-4136-94c8-60e2c61f8a5d" />
 
 ## Проверка создания файла procfs
 
@@ -143,7 +143,7 @@ cat /proc/nf_blacklist
 
 После загрузки модуля файл `/proc/nf_blacklist` должен существовать, а чёрный список должен быть пустым. Файл создаётся с правами доступа `0644`.
 
-![Создание файла procfs]()
+<img width="697" height="80" alt="Проверка файла" src="https://github.com/user-attachments/assets/8f561d1c-4245-46a7-ba70-9585752d9f9a" />
 
 ## Добавление адресов и просмотр чёрного списка
 
@@ -176,7 +176,7 @@ cat /proc/nf_blacklist
 192.0.2.1
 ```
 
-![Добавление адресов]()
+<img width="951" height="257" alt="Добавление адресов" src="https://github.com/user-attachments/assets/f1340f0c-d271-4cdc-af6d-87953c9598d2" />
 
 ## Проверка фильтрации исходящих пакетов
 
@@ -210,7 +210,7 @@ nf: Забанено. Пермачом и навсегда. 127.0.0.2
 
 Количество сообщений в журнале может быть ограничено макросом `pr_info_ratelimited()`.
 
-![Фильтрация пакетов]()
+<img width="1177" height="406" alt="Фильтрация" src="https://github.com/user-attachments/assets/f68cc3f9-b850-4ac4-9716-1d40dc0b0fed" />
 
 ## Удаление адреса и повторная проверка
 
@@ -235,7 +235,7 @@ ping -4 -c 3 -W 1 127.0.0.2
 
 После удаления адреса из чёрного списка пакеты снова должны пропускаться модулем.
 
-![Удаление адреса]()
+<img width="956" height="250" alt="Удаление адреса" src="https://github.com/user-attachments/assets/77092a4d-df24-42ba-851c-ba82e4560da6" />
 
 ## Проверка обработки некорректных данных
 
@@ -299,7 +299,7 @@ cat /proc/nf_blacklist
 192.0.2.1
 ```
 
-![Обработка ошибок]()
+<img width="1066" height="207" alt="Обработка ошибок" src="https://github.com/user-attachments/assets/4c00f4f1-1003-4f10-b494-bf03ae3fec1d" />
 
 ## Проверка ограничения размера чёрного списка
 
@@ -339,7 +339,7 @@ No space left on device
 
 Обработчик `blacklist_write()` возвращает код ошибки `-ENOSPC`, предотвращая выход за границы массива.
 
-![Ограничение размера списка]()
+<img width="1007" height="191" alt="Проверка переполнения" src="https://github.com/user-attachments/assets/d14d206d-f0ef-4fae-ae89-91b0e8ea9bec" />
 
 ## Выгрузка модуля
 
@@ -358,4 +358,4 @@ sudo dmesg | tail -1
 nf: Модуль выгружен(
 ```
 
-![Выгрузка модуля]()
+<img width="710" height="185" alt="Выгрузка модуля" src="https://github.com/user-attachments/assets/feadf1ab-1747-4aee-af9c-4c9a3025f739" />
